@@ -766,8 +766,6 @@ def buat_jendela_utama():
             for widget in area_pilihan.winfo_children():
                 widget.destroy()
 
-                print("JUMLAH TOMBOL SEBELUM PENCARIAN:", len(daftar_tombol_materi.winfo_children()))
-
             for indeks, pilihan in enumerate(data["pilihan"]):
                 tk.Radiobutton(
                     area_pilihan, text=f"{chr(65 + indeks)}. {pilihan}",
