@@ -4,6 +4,12 @@
 
 Flowchart ini menggambarkan alur utama aplikasi MPI Pemrograman Dasar Python serta proses pengerjaan kuis.
 
+## Tampilan Flowchart
+
+![Flowchart Alur Utama Aplikasi](flowchart-utama.png)
+
+![Flowchart Proses Pengerjaan Kuis](flowchart-kuis.png)
+
 ## 1. Flowchart Alur Utama Aplikasi
 
 ```mermaid
