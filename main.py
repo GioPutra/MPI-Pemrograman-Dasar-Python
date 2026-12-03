@@ -1399,14 +1399,16 @@ def buat_jendela_utama():
         jumlah_mudah = sum(1 for data in riwayat if data["tingkat"] == "Mudah")
         jumlah_menengah = sum(1 for data in riwayat if data["tingkat"] == "Menengah")
         jumlah_sulit = sum(1 for data in riwayat if data["tingkat"] == "Sulit")
+        jumlah_materi = sum(1 for data in riwayat if data["tingkat"] == "Materi")
         informasi = [
-            f"Total percobaan kuis: {jumlah_percobaan}",
+            f"Total seluruh percobaan: {jumlah_percobaan}",
             f"Nilai tertinggi: {nilai_tertinggi}",
             f"Rata-rata nilai: {rata_rata:.2f}",
             f"Total jawaban benar: {total_jawaban_benar}",
             f"Percobaan tingkat Mudah: {jumlah_mudah}",
             f"Percobaan tingkat Menengah: {jumlah_menengah}",
-            f"Percobaan tingkat Sulit: {jumlah_sulit}"
+            f"Percobaan tingkat Sulit: {jumlah_sulit}",
+            f"Percobaan latihan Materi: {jumlah_materi}"
         ]
         jendela_statistik = tk.Toplevel(jendela)
         jendela_statistik.title("Statistik Nilai Kuis")
